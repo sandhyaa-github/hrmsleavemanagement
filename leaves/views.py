@@ -4,8 +4,9 @@ from django.shortcuts import render
 from rest_framework import viewsets, permissions
 from rest_framework.decorators import action
 from rest_framework.response import Response
+
+from hrmsleavemanagement.leaves.serializers import LeaveRequestSerializer
 from .models import LeaveRequest
-from .serializers import LeaveRequestSerializer
 from kafka import KafkaProducer
 import json
 from django.utils import timezone
