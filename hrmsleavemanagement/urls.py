@@ -27,5 +27,5 @@ router.register(r'leaves', LeaveRequestViewSet, basename='leaves')
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('api/', include(router.urls)),
-    path('api/auth/', include('rest_framework.urls')),  # for basic login/logout
+    path('api/auth/', include('rest_framework.urls')),
 ]
