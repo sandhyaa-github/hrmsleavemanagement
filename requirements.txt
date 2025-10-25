@@ -1,0 +1,14 @@
+asgiref==3.10.0
+Django==5.2.7
+django-cors-headers==4.3.0
+djangorestframework==3.14.0
+drf-yasg==1.21.7
+inflection==0.5.1
+kafka-python==2.0.2
+packaging==25.0
+psycopg2-binary==2.9.9
+python-decouple==3.8
+pytz==2025.2
+PyYAML==6.0.3
+sqlparse==0.5.3
+uritemplate==4.2.0
